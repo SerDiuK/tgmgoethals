@@ -66,10 +66,10 @@ export const profile = {
   company: "CardNexus",
   location: "Barcelona, Catalonia",
   tagline:
-    "Senior full-stack engineer and tech lead with twelve years of building web products, previously at Kahoot!",
+    "Senior full-stack engineer with twelve years of building web products, previously tech lead at Kahoot!",
   summary: [
-    "Tech lead and full-stack engineer. As founding engineer at CardNexus, a trading card marketplace with 100k+ users, I picked technologies and built features end to end across the Next.js web app, the Node.js and PostgreSQL backend and the React Native app, and drove SEO, shopping feeds and ad attribution.",
-    "Before that I led a 6–7 person product team at Kahoot! as tech lead, after years of data-heavy Angular work at WeMaintain, Renault Digital and Diabolocom, where I led a team of three. Along the way I've mentored engineers and interviewed candidates. I trained in applied visual arts, and I work best close to design and product.",
+    "Full-stack product engineer, mostly at startups and scale-ups. As founding engineer at CardNexus, a trading card marketplace with 100k+ users, I build features end to end: the PostgreSQL data model, the Node.js API, the Next.js web app and the APIs behind the React Native app. I also drove SEO, shopping feeds and ad attribution.",
+    "Before that I led a 6–7 person product team at Kahoot! as tech lead, running 1:1s and performance reviews, after years of data-heavy work at WeMaintain, Renault Digital and Diabolocom, where I led a team of three. I work best close to design and product.",
     "Day to day I build with Claude Code, custom agent skills and MCP servers.",
   ],
 };
@@ -113,12 +113,12 @@ export const jobs: Job[] = [
       "Trading card marketplace and collection manager, web and mobile, with 100k+ users.",
     roles: [{ title: "Founding Engineer", period: "Feb 2025 – Present" }],
     highlights: [
-      "Built price negotiation between buyers and sellers, end to end on web and mobile: API, cart and checkout, chat and notifications. Also led unique cards: signed, altered and misprint copies.",
+      "Designed and built price negotiation between buyers and sellers end to end: the PostgreSQL data model, the oRPC API behind web and mobile, cart and checkout, chat, notifications and the web UI. Handled concurrency with row locks, partial unique indexes and stock reservations, with Postgres NOTIFY for real-time updates. Also led unique cards: signed, altered and misprint copies.",
       "Led ad attribution, showing which ads drive sales: server-side conversion APIs for Meta, Reddit and TikTok, deduplicated against the browser pixels; Google Ads enhanced conversions; first- and last-touch UTM attribution; AppsFlyer with SKAN and deep links.",
       "Got listings in front of shoppers on Google and Meta: set up the Merchant Center and catalog feeds for the EU and US, updated in near real time, and handled most of the technical SEO for hundreds of thousands of product pages.",
       "Built much of the web app: the original user service, inventory and import tools, lists, a drag-and-drop binder view. Set up the design system with Storybook and Figma tokens, and built 20+ of its components.",
       "Chose and set up the services for chat, notifications and cookie consent: Stream Chat, Novu, and Termly with Google Consent Mode v2.",
-      "Looked after quality: reviewed 195 pull requests, mostly for the React Native app, and wrote end-to-end tests for the Stripe checkout.",
+      "Wrote end-to-end tests for the Stripe checkout.",
     ],
     stack: [
       "Next.js",
@@ -128,13 +128,13 @@ export const jobs: Job[] = [
       "TanStack Query",
       "Tailwind CSS",
       "Node.js",
+      "Express",
       "oRPC",
       "PostgreSQL",
       "Drizzle",
       "React Native",
       "Expo",
       "Stripe",
-      "Cloudflare Workers",
       "Turborepo",
     ],
   },
@@ -148,11 +148,21 @@ export const jobs: Job[] = [
       { title: "Senior Frontend Developer", period: "Jul 2022 – Nov 2023" },
     ],
     highlights: [
-      "Led a 6–7 person product team as tech lead, mentoring its engineers and interviewing candidates.",
+      "Led a 6–7 person product team as tech lead: 1:1s, performance reviews, mentoring and interviewing.",
       "Migrated a product from AngularJS to Angular.",
       "Built in-app chat with a third-party chat SDK.",
+      "Fixed bugs in the Node.js and Express backend.",
     ],
-    stack: ["Angular", "AngularJS", "RxJS", "TypeScript"],
+    stack: [
+      "Angular",
+      "AngularJS",
+      "RxJS",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Nx",
+    ],
   },
   {
     company: "WeMaintain",
@@ -191,7 +201,7 @@ export const jobs: Job[] = [
       { title: "Frontend Developer", period: "Jul 2017 – Mar 2018" },
     ],
     highlights: [
-      "Led three frontend engineers across Paris and Russia on the company's contact-centre software, and interviewed candidates.",
+      "Led three frontend engineers across Paris and Russia on the company's contact-centre software, with 1:1s and performance reviews, and interviewed candidates.",
     ],
     stack: ["Angular"],
   },
@@ -266,7 +276,13 @@ export const projects: Project[] = [
 export const skillGroups: SkillGroup[] = [
   {
     label: "Leadership",
-    skills: ["Technical leadership", "Mentoring", "Interviewing", "Code review"],
+    skills: [
+      "Technical leadership",
+      "1:1s and performance reviews",
+      "Mentoring",
+      "Interviewing",
+      "Code review",
+    ],
   },
   {
     label: "Frontend",
@@ -286,7 +302,16 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: "Backend",
-    skills: ["Node.js", "PostgreSQL", "Drizzle", "oRPC", "GraphQL"],
+    skills: [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Drizzle",
+      "oRPC",
+      "tRPC",
+      "GraphQL",
+      "MongoDB",
+    ],
   },
   {
     label: "Mobile",
@@ -313,13 +338,14 @@ export const skillGroups: SkillGroup[] = [
     skills: ["Vitest", "Playwright", "Cypress", "Storybook"],
   },
   {
-    label: "Platform",
+    label: "Cloud and tooling",
     skills: [
+      "AWS (S3, SQS, ECS, Lambda, API Gateway)",
+      "Terraform",
+      "Docker",
+      "GitHub Actions",
       "Turborepo",
       "Nx",
-      "GitHub Actions",
-      "Docker",
-      "Cloudflare Workers",
       "OpenTelemetry",
     ],
   },
@@ -329,7 +355,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: "AI",
-    skills: ["Claude Code", "Agent skills", "MCP servers"],
+    skills: ["Claude Code", "Agent skills and hooks", "MCP servers"],
   },
 ];
 
